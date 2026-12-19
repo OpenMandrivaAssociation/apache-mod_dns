@@ -7,7 +7,7 @@
 Summary:	DNS Protocol module for Apache 2.x
 Name:		apache-%{mod_name}
 Version:	1.02
-Release:	12
+Release:	13
 Group:		System/Servers
 License:	Apache License
 URL:		https://www.beamartyr.net/
